@@ -2,6 +2,8 @@
 
 Search for package `ScribeGlossaryWriter` within nuget and add it to the solution containing the domain model.
 
+Nuget package locations: `https://www.nuget.org/packages/ScribeGlossaryWriter`
+
 ## 2) Add the attributes to your domain classes.
 
 **Aggregate Roots** include a header describing what they do and what module they belong:
